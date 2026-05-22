@@ -1,0 +1,253 @@
+- generic [ref=e2]:
+  - banner
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - navigation [ref=e7]:
+        - list [ref=e8]:
+          - listitem [ref=e9]: Brand Strategy
+          - listitem [ref=e10]:
+            - img [ref=e12]
+            - text: Integrated Marketing
+          - listitem [ref=e14]:
+            - img [ref=e16]
+            - text: Business Development
+          - listitem [ref=e18]:
+            - img [ref=e20]
+            - text: Content Strategy
+          - listitem [ref=e22]:
+            - img [ref=e24]
+            - text: Go-to-Market
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - heading "Shailee Dave" [level=1] [ref=e30]
+              - paragraph [ref=e31]: Associate Vice President – Marketing & Communications
+            - generic [ref=e32]:
+              - heading "BRANDS" [level=2] [ref=e33]
+              - heading "THAT MOVE" [level=2] [ref=e34]
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - generic [ref=e37]: BS
+                - generic [ref=e38]: Brand Strategy
+              - generic [ref=e39]:
+                - generic [ref=e40]: DM
+                - generic [ref=e41]: Digital Marketing
+              - generic [ref=e42]:
+                - generic [ref=e43]: CS
+                - generic [ref=e44]: Content Strategy
+              - generic [ref=e45]:
+                - generic [ref=e46]: B2
+                - generic [ref=e47]: B2B Marketing
+              - generic [ref=e48]:
+                - generic [ref=e49]: GM
+                - generic [ref=e50]: Go-to-Market
+            - paragraph [ref=e51]: 8+ years bridging traditional experiential branding with modern digital ecosystems — growing domestic and international B2B/B2C markets for industries from food-tech to industrial machinery.
+          - generic [ref=e53]:
+            - link "dave.shailee@yahoo.in" [ref=e54] [cursor=pointer]:
+              - /url: mailto:dave.shailee@yahoo.in
+              - img [ref=e55]
+              - text: dave.shailee@yahoo.in
+            - link "+91 97274 37956" [ref=e58] [cursor=pointer]:
+              - /url: tel:+919727437956
+              - img [ref=e59]
+              - text: +91 97274 37956
+            - link "shailee-dave-2944857b" [ref=e62] [cursor=pointer]:
+              - /url: https://linkedin.com/in/shailee-dave-2944857b
+              - img [ref=e63]
+              - text: shailee-dave-2944857b
+        - generic:
+          - generic:
+            - paragraph:
+              - text: Strategy with purpose.
+              - text: Marketing with impact.
+          - img "Shailee Dave"
+    - generic [ref=e66]:
+      - generic [ref=e69]: About
+      - generic [ref=e70]:
+        - img "Shailee Dave" [ref=e73]
+        - generic [ref=e76]:
+          - heading "Strategic Marketing Leadership" [level=2] [ref=e77]:
+            - text: Strategic Marketing
+            - text: Leadership
+          - paragraph [ref=e78]: Dynamic Marketing and Branding Specialist with over eight years of cross-functional experience spanning brand strategy, product management, and international business development.
+          - paragraph [ref=e79]: Proven track record leading product management for advanced industrial printing technologies, driving global market expansion, and steering corporate communications at the AVP level. Skilled at bridging traditional offline experiential branding with modern digital ecosystems to capture and grow both domestic and international B2B/B2C markets.
+          - generic [ref=e80]:
+            - generic [ref=e81]:
+              - generic [ref=e82]: 8+
+              - generic [ref=e83]: Years Experience
+            - generic [ref=e84]:
+              - generic [ref=e85]: "4"
+              - generic [ref=e86]: Industries Served
+            - generic [ref=e87]:
+              - generic [ref=e88]: B2B & B2C
+              - generic [ref=e89]: Global Market Reach
+            - generic [ref=e90]:
+              - generic [ref=e91]: AVP
+              - generic [ref=e92]: Current Seniority
+          - generic [ref=e93]:
+            - img [ref=e94]
+            - text: Ahmedabad, Gujarat, India
+      - heading "What I Bring" [level=3] [ref=e97]
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - img [ref=e101]
+          - generic [ref=e103]:
+            - generic [ref=e104]: Integrated Marketing
+            - paragraph [ref=e105]: End-to-end campaign architecture across digital, offline, and experiential channels.
+        - generic [ref=e106]:
+          - img [ref=e108]
+          - generic [ref=e110]:
+            - generic [ref=e111]: Global Market Expansion
+            - paragraph [ref=e112]: Represented Asian markets internationally; managed domestic and export growth across multiple sectors.
+        - generic [ref=e113]:
+          - img [ref=e115]
+          - generic [ref=e117]:
+            - generic [ref=e118]: Cross-functional Leadership
+            - paragraph [ref=e119]: Aligning product, sales, and creative teams to execute high-impact brand initiatives.
+    - generic [ref=e121]:
+      - generic [ref=e124]: Career Journey
+      - heading "Work Experience" [level=2] [ref=e125]
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - generic [ref=e129]:
+            - generic [ref=e130]: Nov 2023 – Present
+            - generic [ref=e131]: Current Role
+          - heading "Associate Vice President – Marketing Communications" [level=3] [ref=e132]
+          - paragraph [ref=e133]: A. Innovative Food Products Limited (SharEat) · Ahmedabad
+          - list [ref=e134]:
+            - listitem [ref=e135]: Leading strategic marketing communications, brand development, and portfolio positioning for the SharEat brand.
+            - listitem [ref=e137]: Developing and executing integrated marketing plans designed to support business objectives, expand market reach, and drive revenue growth.
+        - generic [ref=e139]:
+          - generic [ref=e142]: Feb 2023 – Nov 2023
+          - heading "Asst. Manager – Marketing & Business Development" [level=3] [ref=e143]
+          - paragraph [ref=e144]: Gateway Group of Companies · Ahmedabad
+          - list [ref=e145]:
+            - listitem [ref=e146]: Developed and executed offline branding strategies for a leading conglomerate with interests in real estate, hospitality, education, and healthcare.
+            - listitem [ref=e148]: Oversaw market research and analysis to identify target audience trends and optimise campaign outcomes.
+            - listitem [ref=e150]: Managed cross-functional teams to ensure successful execution of events and experiential marketing initiatives.
+        - generic [ref=e152]:
+          - generic [ref=e154]:
+            - generic [ref=e155]: Jan 2019 – Jan 2023
+            - generic [ref=e156]: Key Achievement
+          - heading "Brand Manager / Product Manager" [level=3] [ref=e157]
+          - paragraph [ref=e158]: Arrow Digital Pvt. Ltd. · Ahmedabad
+          - list [ref=e159]:
+            - listitem [ref=e160]: Promoted to Product Manager for Garment Printing Technologies; served as primary technical and marketing lead for the Pan-India market.
+            - listitem [ref=e162]: Spearheaded collaborations with e-commerce platforms and fashion brands to adopt sustainable, on-demand printing solutions.
+            - listitem [ref=e164]: Educated B2B clients across industries on printing capabilities to create a "Wow effect" and brand differentiation.
+            - listitem [ref=e166]: Managed market expansion for flexible packaging in both domestic and international markets.
+          - generic [ref=e168]:
+            - img [ref=e169]
+            - paragraph [ref=e171]: Selected to represent Asian countries at an international meeting for Garment Printing Technologies — within the first year of tenure.
+        - generic [ref=e172]:
+          - generic [ref=e175]: Oct 2012 – Dec 2018
+          - heading "E-Marketing Manager" [level=3] [ref=e176]
+          - paragraph [ref=e177]: A. Innovative International Ltd. · India
+          - list [ref=e178]:
+            - listitem [ref=e179]: Directed marketing efforts for specialised CNC and Robotic Waterjet/Laser cutting machinery globally.
+            - listitem [ref=e181]: Enhanced the company's reputation as a premium manufacturer and exporter through targeted digital and trade-based marketing.
+    - generic [ref=e184]:
+      - generic [ref=e187]: Expertise
+      - heading "Core Competencies" [level=2] [ref=e188]
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - img [ref=e192]
+          - heading "Strategy" [level=3] [ref=e194]
+          - generic [ref=e195]:
+            - generic [ref=e196]: Content Strategy
+            - generic [ref=e197]: Integrated Marketing
+            - generic [ref=e198]: Brand Management
+            - generic [ref=e199]: Go-to-Market Strategy
+        - generic [ref=e200]:
+          - img [ref=e202]
+          - heading "Content" [level=3] [ref=e204]
+          - generic [ref=e205]:
+            - generic [ref=e206]: Web Content Writing
+            - generic [ref=e207]: SEO Writing
+            - generic [ref=e208]: Content Management
+            - generic [ref=e209]: B2B Marketing
+        - generic [ref=e210]:
+          - img [ref=e212]
+          - heading "Technical" [level=3] [ref=e215]
+          - generic [ref=e216]:
+            - generic [ref=e217]: Market Analysis
+            - generic [ref=e218]: Digital Marketing Tools
+            - generic [ref=e219]: Sustainable Print Tech
+            - generic [ref=e220]: E-Commerce Platforms
+        - generic [ref=e221]:
+          - img [ref=e223]
+          - heading "Leadership" [level=3] [ref=e225]
+          - generic [ref=e226]:
+            - generic [ref=e227]: Team Coaching
+            - generic [ref=e228]: Stakeholder Management
+            - generic [ref=e229]: Cross-functional Leadership
+            - generic [ref=e230]: Experiential Marketing
+    - generic [ref=e232]:
+      - generic [ref=e235]: Credentials
+      - heading "Certifications" [level=2] [ref=e236]
+      - generic [ref=e237]:
+        - generic [ref=e238]:
+          - img [ref=e240]
+          - generic [ref=e242]:
+            - generic [ref=e243]: Digital Marketing Tools and Services
+            - generic [ref=e244]: Digital Marketing
+        - generic [ref=e245]:
+          - img [ref=e247]
+          - generic [ref=e249]:
+            - generic [ref=e250]: Ecommerce Fundamentals
+            - generic [ref=e251]: E-Commerce
+        - generic [ref=e252]:
+          - img [ref=e254]
+          - generic [ref=e256]:
+            - generic [ref=e257]: Ecommerce with Facebook & Instagram
+            - generic [ref=e258]: E-Commerce · Social Commerce
+        - generic [ref=e259]:
+          - img [ref=e261]
+          - generic [ref=e263]:
+            - generic [ref=e264]: B2B Content Marketing Strategy
+            - generic [ref=e265]: Content Strategy
+        - generic [ref=e266]:
+          - img [ref=e268]
+          - generic [ref=e270]:
+            - generic [ref=e271]: SEO Writing
+            - generic [ref=e272]: Content Strategy
+        - generic [ref=e273]:
+          - img [ref=e275]
+          - generic [ref=e277]:
+            - generic [ref=e278]: Increase Sales with ChatGPT
+            - generic [ref=e279]: AI · Sales Strategy
+      - generic [ref=e280]:
+        - img [ref=e282]
+        - generic [ref=e285]:
+          - generic [ref=e286]: Bachelors in Electrical Engineering
+          - generic [ref=e287]: Little Star High School · Ahmedabad
+    - generic [ref=e290]:
+      - heading "Let's Connect" [level=2] [ref=e293]
+      - paragraph [ref=e294]: Open to strategic marketing leadership roles, consulting opportunities, and brand collaboration conversations.
+      - generic [ref=e295]:
+        - link "Email dave.shailee@yahoo.in" [ref=e296] [cursor=pointer]:
+          - /url: mailto:dave.shailee@yahoo.in
+          - img [ref=e297]
+          - generic [ref=e299]:
+            - generic [ref=e300]: Email
+            - generic [ref=e301]: dave.shailee@yahoo.in
+        - link "Mobile +91 97274 37956" [ref=e302] [cursor=pointer]:
+          - /url: tel:+919727437956
+          - img [ref=e303]
+          - generic [ref=e305]:
+            - generic [ref=e306]: Mobile
+            - generic [ref=e307]: +91 97274 37956
+        - link "LinkedIn shailee-dave-2944857b" [ref=e308] [cursor=pointer]:
+          - /url: https://linkedin.com/in/shailee-dave-2944857b
+          - img [ref=e309]
+          - generic [ref=e311]:
+            - generic [ref=e312]: LinkedIn
+            - generic [ref=e313]: shailee-dave-2944857b
+        - generic [ref=e314]:
+          - img [ref=e315]
+          - generic [ref=e318]:
+            - generic [ref=e319]: Location
+            - generic [ref=e320]: Ahmedabad, Gujarat, India
+  - contentinfo [ref=e321]:
+    - paragraph [ref=e322]: Shailee Dave · Marketing & Communications · © 2026
